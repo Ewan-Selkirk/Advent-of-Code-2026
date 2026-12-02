@@ -7,7 +7,9 @@ class InputFile
 		lines = []
 		File.open("#{@filename}", "r") do |f|
 			f.each_line do |line|
-				lines.push(line.gsub("\n", "").to_i)
+				if line != "" then
+					lines.push(line.gsub("\n", ""))
+				end
 			end
 		end
 

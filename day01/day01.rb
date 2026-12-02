@@ -1,6 +1,8 @@
 require "../file.rb"
 
 def part_1(input)
+	input.map! { |e| e.to_i }
+
 	ids = {}
 
 	input.each { |id| 
@@ -12,11 +14,13 @@ def part_1(input)
 	}
 
 	value = 1
-	ids.sort_by{|k,v| v}[-3, 3].to_h.each { |k, _| value = value * k}
+	ids.sort_by{|k,v| v}[-3, 3].each { |k, _| value = value * k}
 	return value
 end
 
 def part_2(input)
+	input.map! { |e| e.to_i }
+
 	ids = {}
 
 	input.each { |id| 
@@ -28,7 +32,7 @@ def part_2(input)
 	}
 
 	value = 1
-	ids.sort_by{|k,v| v}[0, 3].to_h.each { |k, _| value = value * k}
+	ids.sort_by{|k,v| v}[0, 3].each { |k, _| value = value * k}
 	return value
 end
 
