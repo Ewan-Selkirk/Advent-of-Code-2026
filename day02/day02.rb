@@ -44,7 +44,6 @@ def part_2(input)
 		input = input.split("")
 	end
 
-	distances = {"r" => 1, "o" => 2, "y" => 3, "g" => 4, "b" => 5, "v" => 6}
 	current_pos = "r"
 	distance = 0
 
